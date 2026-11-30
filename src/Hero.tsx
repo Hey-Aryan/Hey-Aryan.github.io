@@ -56,7 +56,7 @@ const panes: { file: string; tag?: string; mobile?: boolean; lines: Line[] }[] =
       [['[kyc]     ', C], ['deepfake modules']],
       [['          ', ''], ['+25%', G], [' verification accuracy']],
       [['[search]  ', C], ['embedding retrieval']],
-      [['          ', ''], ['−40%', G], [' similarity search time']],
+      [['          ', ''], ['−40%', G], [' search time']],
       [['[speaker] ', C], ['AST fine-tuning']],
       [['          ', ''], ['+15%', G], [' recognition']],
       [['[rag]     ', C], ['+20%', G], [' retrieval accuracy']],
