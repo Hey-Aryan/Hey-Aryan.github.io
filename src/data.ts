@@ -15,6 +15,7 @@ export const experience = [
   {
     role: 'AI Engineer',
     org: 'pi-labs.ai',
+    logo: '/logos/pi-labs.png',
     place: 'Pune, India',
     period: 'Jun 2025 — Present',
     focus: 'Speech AI systems · Scalable inference · Model optimisation',
@@ -26,6 +27,7 @@ export const experience = [
   {
     role: 'AI Intern',
     org: 'pi-labs.ai',
+    logo: '/logos/pi-labs.png',
     place: 'Pune, India',
     period: 'Jul 2024 — May 2025',
     focus: 'Face analytics · Multimodal AI · System enhancements',
@@ -38,6 +40,7 @@ export const experience = [
   {
     role: 'Data Science Intern',
     org: 'avivo.ai',
+    logo: '/logos/avivo.png',
     place: 'Texas (Remote)',
     period: 'Jan 2024 — Jun 2024',
     focus: 'Vector databases · RAG optimisation · AWS deployment',
@@ -63,10 +66,10 @@ export const skillGroups = [
   {
     name: 'Frameworks',
     items: [
-      ['PyTorch', 2],
-      ['TensorFlow', 1],
-      ['NVIDIA NeMo', 1],
-      ['Vector databases', 1],
+      ['PyTorch', 3],
+      ['TensorFlow', 2],
+      ['NVIDIA NeMo', 3],
+      ['Vector databases', 3],
     ],
   },
   {

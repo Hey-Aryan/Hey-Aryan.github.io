@@ -156,9 +156,14 @@ function Experience() {
       <ol>
         {experience.map((e) => (
           <li key={e.role + e.period} className="grid gap-4 border-t border-hairline py-10 first:border-0 first:pt-0 md:grid-cols-[240px_1fr] md:gap-12">
-            <div>
-              <p className="tnum text-sm text-muted">{e.period}</p>
-              <p className="mt-1 text-sm text-muted">{e.place}</p>
+            <div className="flex items-start gap-4 md:block">
+              <span className="grid size-12 shrink-0 place-items-center rounded-lg border border-hairline bg-white">
+                <img src={e.logo} alt={`${e.org} logo`} width={28} height={28} className="size-7 object-contain" loading="lazy" />
+              </span>
+              <div className="md:mt-4">
+                <p className="tnum text-sm text-muted">{e.period}</p>
+                <p className="mt-1 text-sm text-muted">{e.place}</p>
+              </div>
             </div>
             <div>
               <h3 className="display-sm">
