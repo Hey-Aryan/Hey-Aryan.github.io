@@ -1,25 +1,26 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-primary: #0007cd;
-  --color-primary-active: #0005a3;
-  --color-primary-glow: #1a26ff;
-  --color-ink: #ffffff;
-  --color-body: #a8a8a8;
-  --color-muted: #888888;
-  --color-muted-soft: #666666;
-  --color-hairline: #222222;
-  --color-hairline-soft: #1a1a1a;
-  --color-hairline-strong: #333333;
-  --color-canvas: #0f0f0f;
-  --color-canvas-deep: #000000;
-  --color-card: #181818;
-  --color-card-elevated: #222222;
-  --color-strong: #2a2a2a;
-  --color-cyan: #00d4ff;
-  --color-success: #33d17a;
-  /* Blue text needs a lighter tone than #0007cd to pass contrast on near-black. */
-  --color-link: #8f95ff;
+  /* Warm, low-glare adaptation of the Composio palette: charcoal instead of black,
+     off-white instead of #fff, a softer indigo instead of electric blue. */
+  --color-primary: #3d46d6;
+  --color-primary-active: #323ab8;
+  --color-primary-glow: #5a62e6;
+  --color-ink: #ede7de;
+  --color-body: #b3aca2;
+  --color-muted: #978f85;
+  --color-muted-soft: #877f75;
+  --color-hairline: #2f2b26;
+  --color-hairline-soft: #27241f;
+  --color-hairline-strong: #3d3832;
+  --color-canvas: #1d1b18;
+  --color-canvas-deep: #161412;
+  --color-card: #24211d;
+  --color-card-elevated: #2d2a25;
+  --color-strong: #36322c;
+  --color-cyan: #86c5d4;
+  --color-success: #8fcaa0;
+  --color-link: #a9aef3;
 
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'JetBrains Mono Variable', 'Fira Code', ui-monospace, monospace;
@@ -27,23 +28,23 @@
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Light band, as on composio.dev: white floor, near-black ink. Redefines the same tokens,
+/* Light band, as on composio.dev: warm off-white floor, soft near-black ink. Redefines the same tokens,
    so every utility inside a .tone-light section flips without per-element overrides. */
 .tone-light {
-  --color-canvas: #ffffff;
-  --color-ink: #0f0f0f;
-  --color-body: #575757;
-  --color-muted: #6b6b6b;
-  --color-muted-soft: #767676;
-  --color-hairline: #e6e6e6;
-  --color-hairline-soft: #efefef;
-  --color-hairline-strong: #d4d4d4;
-  --color-card: #fafafa;
-  --color-card-elevated: #f0f0f0;
-  --color-strong: #e6e6e6;
-  --color-link: #0007cd;
-  --color-success: #12804a;
-  --color-cyan: #006b85;
+  --color-canvas: #f4f0ea;
+  --color-ink: #27231f;
+  --color-body: #5c554d;
+  --color-muted: #6c655c;
+  --color-muted-soft: #736c63;
+  --color-hairline: #e1dad0;
+  --color-hairline-soft: #e9e3da;
+  --color-hairline-strong: #d1c9bd;
+  --color-card: #efeae3;
+  --color-card-elevated: #e7e1d7;
+  --color-strong: #ddd6ca;
+  --color-link: #3d46d6;
+  --color-success: #2f7a4b;
+  --color-cyan: #2f6f80;
   color-scheme: light;
 }
 
@@ -69,7 +70,7 @@
     text-wrap: balance;
   }
   p { text-wrap: pretty; }
-  ::selection { background: var(--color-primary); color: #fff; }
+  ::selection { background: var(--color-primary); color: #f7f4ef; }
   :focus-visible {
     outline: 2px solid var(--color-link);
     outline-offset: 3px;
@@ -95,7 +96,7 @@
     font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap;
     transition: background-color 160ms var(--ease-out-expo), border-color 160ms var(--ease-out-expo), color 160ms;
   }
-  .btn-primary { background: var(--color-primary); color: #fff; }
+  .btn-primary { background: var(--color-primary); color: #f7f4ef; }
   .btn-primary:hover { background: var(--color-primary-glow); }
   .btn-primary:active { background: var(--color-primary-active); }
   .btn-secondary { background: var(--color-card-elevated); color: var(--color-ink); }
@@ -106,15 +107,15 @@
   .text-link { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-hairline-strong); transition: text-decoration-color 160ms; }
   .text-link:hover { text-decoration-color: var(--color-link); }
 
-  .tone-light .spotlight { opacity: 0.35; }
-  .spotlight {
-    pointer-events: none; position: absolute;
-    background: radial-gradient(closest-side, rgb(26 38 255 / 0.55), rgb(0 7 205 / 0.18) 55%, transparent 100%);
-    filter: blur(20px);
-  }
 }
 
+@keyframes map-flow { to { stroke-dashoffset: -48; } }
+@keyframes map-breathe { 50% { transform: scale(1.35); opacity: 0.55; } }
+.map-flow { stroke-dasharray: 2 6; animation: map-flow 7s linear infinite; }
+.map-breathe { transform-box: fill-box; transform-origin: center; animation: map-breathe 5s ease-in-out infinite; }
+
 @media (prefers-reduced-motion: reduce) {
+  .map-flow, .map-breathe { animation: none !important; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

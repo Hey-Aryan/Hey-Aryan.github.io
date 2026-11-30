@@ -31,7 +31,7 @@ export function AttentionMatrix() {
                 width={cell}
                 height={cell}
                 rx={3}
-                fill={w === 0 ? '#141414' : `rgb(${26 + w * 120} ${38 + w * 130} 255 / ${0.12 + w * 0.88})`}
+                fill={w === 0 ? '#2a2722' : `rgb(${92 + w * 92} ${98 + w * 92} ${214 + w * 26} / ${0.14 + w * 0.8})`}
               />
             )
           }),
@@ -59,25 +59,25 @@ export function EmbeddingDiagram() {
       <svg viewBox="0 0 400 290" className="w-full" role="img" aria-label="Diagram: text, image, audio and video encoders project into one shared embedding space, aligned with a contrastive objective, feeding a graph-based retrieval index.">
         <defs>
           <radialGradient id="space" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#1a26ff" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#0007cd" stopOpacity="0" />
+            <stop offset="0%" stopColor="#5a62e6" stopOpacity="0.28" />
+            <stop offset="100%" stopColor="#3d46d6" stopOpacity="0" />
           </radialGradient>
         </defs>
         {modalities.map((m, k) => {
           const y = 38 + k * 62
           return (
             <g key={m}>
-              <rect x={8} y={y - 17} width={92} height={34} rx={8} fill="#222" stroke="#333" />
+              <rect x={8} y={y - 17} width={92} height={34} rx={8} fill="#2d2a25" stroke="#3d3832" />
               <text x={54} y={y + 4} textAnchor="middle" fontSize="12" className="fill-ink font-sans">{m}</text>
-              <path d={`M100 ${y} C 160 ${y}, 170 150, 214 150`} fill="none" stroke="#333" strokeWidth="1.5" />
-              <circle cx={100} cy={y} r={2.5} fill="#8f95ff" />
+              <path d={`M100 ${y} C 160 ${y}, 170 150, 214 150`} fill="none" stroke="#3d3832" strokeWidth="1.5" />
+              <circle cx={100} cy={y} r={2.5} fill="#a9aef3" />
             </g>
           )
         })}
         <circle cx={280} cy={150} r={96} fill="url(#space)" />
-        <circle cx={280} cy={150} r={78} fill="none" stroke="#333" strokeDasharray="3 5" />
+        <circle cx={280} cy={150} r={78} fill="none" stroke="#3d3832" strokeDasharray="3 5" />
         {pts.map(([x, y], i) => (
-          <circle key={i} cx={x} cy={y} r={3.2} fill={i < 5 ? '#8f95ff' : i < 9 ? '#00d4ff' : '#fff'} opacity={0.9} />
+          <circle key={i} cx={x} cy={y} r={3.2} fill={i < 5 ? '#a9aef3' : i < 9 ? '#86c5d4' : '#ede7de'} opacity={0.9} />
         ))}
         <text x={280} y={262} textAnchor="middle" fontSize="11" className="fill-muted font-mono">shared embedding space</text>
       </svg>

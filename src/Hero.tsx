@@ -1,7 +1,7 @@
 import { LazyMotion, domAnimation, m, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { profiles } from './Profiles'
-import { WaveField } from './WaveField'
+import { ResearchMap } from './ResearchMap'
 
 export function Hero() {
   const reduce = useReducedMotion()
@@ -46,11 +46,10 @@ export function Hero() {
             </m.ul>
           </div>
           <m.div
-            className="relative"
+            className="relative hidden sm:block"
             {...(reduce ? {} : { initial: { opacity: 0 }, animate: { opacity: 1 }, transition: { delay: 0.3, duration: 1.4 } })}
           >
-            <div className="spotlight inset-[8%] opacity-70" aria-hidden />
-            <WaveField className="relative block h-[200px] w-full sm:h-[300px] lg:h-[500px]" />
+            <ResearchMap className="mx-auto block w-full max-w-[560px]" />
           </m.div>
         </div>
       </section>
