@@ -1,31 +1,31 @@
 ---
 version: alpha
 name: Composio-design-analysis
-description: A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#0007cd`). The page floor is near-black (`#0f0f0f`); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600. The brand's strongest visual signature is a four-pane terminal-style mockup (a 2×2 grid of dark code/output panels) with a central blue spotlight glow — used as the homepage hero anchor.
+description: A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#3d46d6`). The page floor is near-black (`#1d1b18`); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600. The brand's strongest visual signature is a four-pane terminal-style mockup (a 2×2 grid of dark code/output panels) with a central blue spotlight glow — used as the homepage hero anchor.
 
 colors:
-  primary: "#0007cd"
-  primary-active: "#0005a3"
-  primary-glow: "#1a26ff"
-  ink: "#ffffff"
-  body: "#a8a8a8"
-  body-strong: "#ffffff"
-  muted: "#888888"
-  muted-soft: "#666666"
-  hairline: "#222222"
-  hairline-soft: "#1a1a1a"
-  hairline-strong: "#333333"
-  canvas: "#0f0f0f"
-  canvas-deep: "#000000"
-  surface-card: "#181818"
-  surface-card-elevated: "#222222"
-  surface-strong: "#2a2a2a"
-  on-primary: "#ffffff"
-  on-dark: "#ffffff"
-  accent-cyan: "#00d4ff"
+  primary: "#3d46d6"
+  primary-active: "#323ab8"
+  primary-glow: "#5a62e6"
+  ink: "#ede7de"
+  body: "#b3aca2"
+  body-strong: "#ede7de"
+  muted: "#978f85"
+  muted-soft: "#877f75"
+  hairline: "#2f2b26"
+  hairline-soft: "#27241f"
+  hairline-strong: "#3d3832"
+  canvas: "#1d1b18"
+  canvas-deep: "#161412"
+  surface-card: "#24211d"
+  surface-card-elevated: "#2d2a25"
+  surface-strong: "#36322c"
+  on-primary: "#ede7de"
+  on-dark: "#ede7de"
+  accent-cyan: "#86c5d4"
   accent-violet: "#7b3aed"
   semantic-error: "#ff4d4d"
-  semantic-success: "#33d17a"
+  semantic-success: "#8fcaa0"
 
 typography:
   display-mega:
@@ -259,14 +259,14 @@ components:
 
 ## Overview
 
-Composio's marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black `{colors.canvas}` (#0f0f0f) holding white type and a single voltage of **deep electric blue** (`{colors.primary}` — #0007cd) carrying every primary CTA, brand wordmark, and atmospheric spotlight glow that backs the homepage hero.
+Composio's marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black `{colors.canvas}` (#1d1b18) holding white type and a single voltage of **deep electric blue** (`{colors.primary}` — #3d46d6) carrying every primary CTA, brand wordmark, and atmospheric spotlight glow that backs the homepage hero.
 
 Type runs **abcDiatype** as the single sans family across display, body, navigation, and captions. Display sits at weight 500 — confident but not bombastic. Code blocks and terminal mockups switch to JetBrains Mono.
 
 The page rhythm is monolithic: dark canvas top to bottom with subtle elevation steps via card surfaces. The brand's strongest visual signature is a **four-pane terminal-style mockup** — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.
 
 **Key Characteristics:**
-- Single accent: `{colors.primary}` (#0007cd) for primary CTAs, wordmark, spotlight glows.
+- Single accent: `{colors.primary}` (#3d46d6) for primary CTAs, wordmark, spotlight glows.
 - Single sans family: abcDiatype carries everything except code (JetBrains Mono).
 - Dark monolithic canvas: `{colors.canvas}` runs top to bottom; depth from `{colors.surface-card}` and `{colors.surface-card-elevated}` brightness steps.
 - Terminal-mockup hero: 2×2 grid of code/output panes is the brand signature.
@@ -277,34 +277,34 @@ The page rhythm is monolithic: dark canvas top to bottom with subtle elevation s
 ## Colors
 
 ### Brand & Accent
-- **Composio Blue** (`{colors.primary}` — #0007cd): Primary CTAs, wordmark, spotlight glow center.
-- **Composio Blue Active** (`{colors.primary-active}` — #0005a3): Press state.
-- **Spotlight Glow Tone** (`{colors.primary-glow}` — #1a26ff): Brighter blue used inside radial atmospheric glows.
-- **Accent Cyan** (`{colors.accent-cyan}` — #00d4ff): Sparingly on data-flow visualizations.
+- **Composio Blue** (`{colors.primary}` — #3d46d6): Primary CTAs, wordmark, spotlight glow center.
+- **Composio Blue Active** (`{colors.primary-active}` — #323ab8): Press state.
+- **Spotlight Glow Tone** (`{colors.primary-glow}` — #5a62e6): Brighter blue used inside radial atmospheric glows.
+- **Accent Cyan** (`{colors.accent-cyan}` — #86c5d4): Sparingly on data-flow visualizations.
 - **Accent Violet** (`{colors.accent-violet}` — #7b3aed): Inside specific product illustrations only.
 
 ### Surface
-- **Canvas** (`{colors.canvas}` — #0f0f0f): Page floor — near-black.
-- **Canvas Deep** (`{colors.canvas-deep}` — #000000): Pure black for terminal mockup grids and code blocks.
-- **Surface Card** (`{colors.surface-card}` — #181818): Default content card.
-- **Surface Card Elevated** (`{colors.surface-card-elevated}` — #222222): Terminal panes, secondary buttons.
-- **Surface Strong** (`{colors.surface-strong}` — #2a2a2a): Dropdown menus.
+- **Canvas** (`{colors.canvas}` — #1d1b18): Page floor — near-black.
+- **Canvas Deep** (`{colors.canvas-deep}` — #161412): Pure black for terminal mockup grids and code blocks.
+- **Surface Card** (`{colors.surface-card}` — #24211d): Default content card.
+- **Surface Card Elevated** (`{colors.surface-card-elevated}` — #2d2a25): Terminal panes, secondary buttons.
+- **Surface Strong** (`{colors.surface-strong}` — #36322c): Dropdown menus.
 
 ### Hairlines
-- **Hairline** (`{colors.hairline}` — #222222): Default 1px divider.
-- **Hairline Soft** (`{colors.hairline-soft}` — #1a1a1a): Lighter divider.
-- **Hairline Strong** (`{colors.hairline-strong}` — #333333): Stronger panel outline.
+- **Hairline** (`{colors.hairline}` — #2f2b26): Default 1px divider.
+- **Hairline Soft** (`{colors.hairline-soft}` — #27241f): Lighter divider.
+- **Hairline Strong** (`{colors.hairline-strong}` — #3d3832): Stronger panel outline.
 
 ### Text
-- **Ink** (`{colors.ink}` — #ffffff): Display headlines.
-- **Body** (`{colors.body}` — #a8a8a8): Default running-text — soft gray.
-- **Body Strong** (`{colors.body-strong}` — #ffffff): Same as ink.
-- **Muted** (`{colors.muted}` — #888888): Sub-titles, breadcrumbs.
-- **Muted Soft** (`{colors.muted-soft}` — #666666): Disabled text.
-- **On Primary** (`{colors.on-primary}` — #ffffff): White text on blue CTAs.
+- **Ink** (`{colors.ink}` — #ede7de): Display headlines.
+- **Body** (`{colors.body}` — #b3aca2): Default running-text — soft gray.
+- **Body Strong** (`{colors.body-strong}` — #ede7de): Same as ink.
+- **Muted** (`{colors.muted}` — #978f85): Sub-titles, breadcrumbs.
+- **Muted Soft** (`{colors.muted-soft}` — #877f75): Disabled text.
+- **On Primary** (`{colors.on-primary}` — #ede7de): White text on blue CTAs.
 
 ### Semantic
-- **Success** (`{colors.semantic-success}` — #33d17a): "Online", "active" indicators.
+- **Success** (`{colors.semantic-success}` — #8fcaa0): "Online", "active" indicators.
 - **Error** (`{colors.semantic-error}` — #ff4d4d): Validation errors.
 
 ## Typography
@@ -362,10 +362,10 @@ The system uses **brightness-step elevation**: surfaces step up in brightness in
 
 | Level | Treatment | Use |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#0f0f0f) | Body bands, footer |
-| Recessed | `{colors.canvas-deep}` (#000000) | Terminal mockup grid background, code blocks |
-| Card | `{colors.surface-card}` (#181818) | Default content cards |
-| Card elevated | `{colors.surface-card-elevated}` (#222222) | Terminal panes, secondary buttons |
+| Flat (canvas) | `{colors.canvas}` (#1d1b18) | Body bands, footer |
+| Recessed | `{colors.canvas-deep}` (#161412) | Terminal mockup grid background, code blocks |
+| Card | `{colors.surface-card}` (#24211d) | Default content cards |
+| Card elevated | `{colors.surface-card-elevated}` (#2d2a25) | Terminal panes, secondary buttons |
 | Atmospheric glow | Radial gradient using `{colors.primary-glow}` | Hero spotlight backdrop |
 
 ### Decorative Depth
@@ -464,7 +464,7 @@ Compact developer-ergonomic radii — 8px CTAs, 12-16px cards. Signals "develope
 - Don't use full pills on CTAs.
 - Don't drop display weight to 400.
 - Don't add drop shadow tiers.
-- Don't use canvas-deep (#000000) outside terminal/code surfaces.
+- Don't use canvas-deep (#161412) outside terminal/code surfaces.
 - Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA color is what appears on actual page CTAs.
 
 ## Responsive Behavior
@@ -505,6 +505,10 @@ Compact developer-ergonomic radii — 8px CTAs, 12-16px cards. Signals "develope
 - In-product surfaces (toolkit dashboards, agent playground) are behind login walls.
 - Form validation states beyond focus not visible on captured surfaces.
 
-## Portfolio adaptation: light bands
+## Portfolio adaptation (takes precedence over the sections above)
 
-As on composio.dev, the page alternates a dark hero and closing band with white content bands. A `.tone-light` section redefines the same tokens: canvas `#ffffff`, ink `#0f0f0f`, body `#575757`, muted `#6b6b6b`, hairlines `#e6e6e6`/`#efefef`/`#d4d4d4`, link `#0007cd`. The sticky nav adopts the tone of the section beneath it. Rhythm: dark hero → light About/Experience/Skills → dark Projects → light Publications/Education/Certifications/Leadership → dark Contact.
+- **Warm, low-glare palette.** Charcoal and off-white replace black and white; a softer indigo replaces electric blue. Link text on dark is `#a9aef3`.
+- **Light bands.** As on composio.dev, dark and light sections alternate. `.tone-light` redefines the same tokens: canvas `#f4f0ea`, ink `#27231f`, body `#5c554d`, muted `#6c655c`, hairlines `#e1dad0`/`#e9e3da`/`#d1c9bd`, card `#efeae3`, link `#3d46d6`. The sticky nav adopts the tone of the section beneath it.
+- **Rhythm.** Dark hero, light About/Experience/Skills, dark Projects, light Publications/Education/Certifications/Leadership, dark Contact.
+- **Portfolio, not product page.** No terminal-mockup grid, spotlight glow or marketing CTAs. The hero is a plain statement, profile links and an SVG research map (hidden below 640px).
+- **Identity.** The name is set as text with no logo mark. The favicon is a bare blue "A".
