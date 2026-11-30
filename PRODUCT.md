@@ -8,4 +8,6 @@
 
 **Truth sources:** the resume (NYU version, Nov 2026) with later corrections from Aryan (framework years), Google Scholar profile QleYE9EAAAAJ and ORCID 0009-0008-1786-1129. Nothing beyond them is claimed. Phone number and CGPA are intentionally not published.
 
+**Publication dates:** follow the publisher's DOI record where one exists, which differs from the resume for two papers.
+
 **Voice:** precise, engineer-to-engineer, no hype adjectives.

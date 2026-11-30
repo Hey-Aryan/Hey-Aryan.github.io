@@ -273,6 +273,14 @@ function Research() {
                 <i>{p.venue}</i>
                 {p.note && <> · {p.note}</>}
                 {p.cited ? <> · cited by {p.cited}</> : null}
+                {p.doi && (
+                  <>
+                    {' · '}
+                    <a href={`https://doi.org/${p.doi}`} {...ext('https://')} className="text-link" aria-label={`DOI for ${p.title}`}>
+                      DOI
+                    </a>
+                  </>
+                )}
               </p>
             </div>
           </li>

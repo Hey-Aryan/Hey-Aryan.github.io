@@ -97,45 +97,57 @@ export type Publication = {
   year: number
   cited?: number
   note?: string
+  doi?: string
 }
 
-// Newest first, by Google Scholar publication date. Authors and venues as listed on Google Scholar.
+// Newest first, by publisher (DOI record) publication date; Google Scholar for entries without a DOI.
 export const publications: Publication[] = [
-  {
-    title: 'Markovian Transformers: Bridging Sequential Modeling and Attention Mechanisms',
-    authors: 'VK Joshi, S Nirkhi, A Karande, M Motghare, K Singh, B Dey',
-    venue: '3rd IEEE International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Applications (AIQSA-25), Nagpur',
-    date: 'Dec 2025',
-    year: 2025,
-    note: 'Presented',
-  },
   {
     title: 'Enhancing Trust in VideoKYC: Deepfake Detection and Source Attribution',
     authors: 'S Mangrulkar, A Karande, A Zilpelwar, RS Iyengar',
-    venue: '16th EAI International Conference on Digital Forensics & Cyber Crime, Miami, Florida',
-    date: 'Nov 2025',
-    year: 2025,
+    venue: 'Digital Forensics and Cyber Crime (16th EAI ICDF2C, Miami, Florida), Springer, pp. 579–582',
+    date: 'Jun 2026',
+    year: 2026,
     cited: 2,
     note: 'Presented',
+    doi: '10.1007/978-3-032-22545-0_33',
+  },
+  {
+    title: 'Markovian Transformers: Bridging Sequential Modeling and Attention Mechanisms',
+    authors: 'VK Joshi, S Nirkhi, A Karande, M Motghare, K Singh, B Dey',
+    venue: '3rd IEEE International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Applications (AIQSA-25), Nagpur, pp. 1–11',
+    date: 'Dec 2025',
+    year: 2025,
+    note: 'Presented',
+    doi: '10.1109/ICAIQSA67794.2025.11440371',
+  },
+  {
+    title: 'Mitigating Risks in Vehicle Fires: An Integrated Approach for Early Detection and Real-Time Alert System',
+    authors: 'R Suryawanshi, H Bhagat, A Karande, P More, V More',
+    venue: 'Intelligent System and Data Analysis (SSIC 2023), Smart Innovation, Systems and Technologies, Springer, pp. 211–222',
+    date: 'Jan 2025',
+    year: 2025,
+    cited: 1,
+    doi: '10.1007/978-981-97-5200-3_15',
   },
   {
     title: '“RAKSHAK” — A Voice Controlled Smart Safety Device',
     authors: 'D Deshpande, C Rathadl, A Mali, S Jangral, A Karande, R Unde',
-    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11 (Part 2), 2605',
     date: 'Jan 2025',
     year: 2025,
   },
   {
     title: 'Predictive Analysis of Autism Spectrum Disorder using Machine Learning',
     authors: 'B Chavan, A Karande, O Vyvhare, B Sadmake, N Mane, K Singh',
-    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11 (Part 2), 4304',
     date: 'Jan 2025',
     year: 2025,
   },
   {
     title: 'Dynamic Character Replacement in Videos using Motion-Guided Diffusion Techniques',
     authors: 'P Ghadekar, A Karande, B Chavhan, B Sadmake, N Mane, O Vyavhare, K Singh',
-    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11 (Part 2), 3639',
     date: 'Jan 2025',
     year: 2025,
   },
@@ -146,14 +158,7 @@ export const publications: Publication[] = [
     date: 'Jan 2024',
     year: 2024,
     cited: 4,
-  },
-  {
-    title: 'Mitigating Risks in Vehicle Fires: An Integrated Approach for Early Detection and Real-Time Alert System',
-    authors: 'R Suryawanshi, H Bhagat, A Karande, P More, V More',
-    venue: 'International Conference on Smart Systems: Innovations in Computing, Springer Nature Singapore, pp. 211–222',
-    date: 'Oct 2023',
-    year: 2023,
-    cited: 1,
+    doi: '10.1109/Confluence60223.2024.10463225',
   },
 ]
 
