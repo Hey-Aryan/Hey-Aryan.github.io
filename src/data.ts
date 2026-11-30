@@ -6,6 +6,7 @@ export const links = {
   github: 'https://github.com/Hey-Aryan',
   linkedin: 'https://www.linkedin.com/in/aryan-karande-4781b7233/',
   scholar: 'https://scholar.google.com/citations?user=QleYE9EAAAAJ&hl=en',
+  orcid: 'https://orcid.org/0009-0008-1786-1129',
 }
 
 export const scholarStats = { citations: 7, hIndex: 2, i10: 0, papers: 7 }

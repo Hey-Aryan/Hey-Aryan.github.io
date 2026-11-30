@@ -504,3 +504,7 @@ Compact developer-ergonomic radii — 8px CTAs, 12-16px cards. Signals "develope
 - Animation timings out of scope.
 - In-product surfaces (toolkit dashboards, agent playground) are behind login walls.
 - Form validation states beyond focus not visible on captured surfaces.
+
+## Portfolio adaptation: light bands
+
+As on composio.dev, the page alternates a dark hero and closing band with white content bands. A `.tone-light` section redefines the same tokens: canvas `#ffffff`, ink `#0f0f0f`, body `#575757`, muted `#6b6b6b`, hairlines `#e6e6e6`/`#efefef`/`#d4d4d4`, link `#0007cd`. The sticky nav adopts the tone of the section beneath it. Rhythm: dark hero → light About/Experience/Skills → dark Projects → light Publications/Education/Certifications/Leadership → dark Contact.

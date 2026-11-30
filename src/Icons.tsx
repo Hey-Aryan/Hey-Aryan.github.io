@@ -17,3 +17,10 @@ export const ScholarIcon = ({ size = 16, className }: P) => (
     <path d="M12 2 1 9.5l4 2.73V17h2v-3.4L12 17l11-7.5L12 2Zm0 10.6a5.5 5.5 0 0 0-5.18 3.65L12 19.8l5.18-3.55A5.5 5.5 0 0 0 12 12.6Z" />
   </svg>
 )
+
+export const OrcidIcon = ({ size = 16, className }: P) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden className={className}>
+    <circle cx="12" cy="12" r="12" fill="#a6ce39" />
+    <path fill="#fff" d="M7.1 17.4H5.6V7.3h1.5v10.1Zm-.75-11.5a.98.98 0 1 1 0-1.96.98.98 0 0 1 0 1.96ZM9.5 7.3h4.06c3.87 0 5.57 2.77 5.57 5.06 0 2.48-1.94 5.05-5.55 5.05H9.5V7.3Zm1.5 8.75h2.4c3.43 0 4.21-2.6 4.21-3.69 0-1.78-1.13-3.7-4.27-3.7H11v7.39Z" />
+  </svg>
+)

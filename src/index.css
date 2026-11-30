@@ -27,6 +27,26 @@
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Light band, as on composio.dev: white floor, near-black ink. Redefines the same tokens,
+   so every utility inside a .tone-light section flips without per-element overrides. */
+.tone-light {
+  --color-canvas: #ffffff;
+  --color-ink: #0f0f0f;
+  --color-body: #575757;
+  --color-muted: #6b6b6b;
+  --color-muted-soft: #767676;
+  --color-hairline: #e6e6e6;
+  --color-hairline-soft: #efefef;
+  --color-hairline-strong: #d4d4d4;
+  --color-card: #fafafa;
+  --color-card-elevated: #f0f0f0;
+  --color-strong: #e6e6e6;
+  --color-link: #0007cd;
+  --color-success: #12804a;
+  --color-cyan: #006b85;
+  color-scheme: light;
+}
+
 @layer base {
   html {
     background: var(--color-canvas);
@@ -77,14 +97,15 @@
   .btn-primary { background: var(--color-primary); color: #fff; }
   .btn-primary:hover { background: var(--color-primary-glow); }
   .btn-primary:active { background: var(--color-primary-active); }
-  .btn-secondary { background: var(--color-card-elevated); color: #fff; }
+  .btn-secondary { background: var(--color-card-elevated); color: var(--color-ink); }
   .btn-secondary:hover { background: var(--color-strong); }
-  .btn-outline { border: 1px solid var(--color-hairline-strong); color: #fff; }
+  .btn-outline { border: 1px solid var(--color-hairline-strong); color: var(--color-ink); }
   .btn-outline:hover { border-color: var(--color-muted-soft); background: var(--color-card); }
 
   .text-link { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-hairline-strong); transition: text-decoration-color 160ms; }
   .text-link:hover { text-decoration-color: var(--color-link); }
 
+  .tone-light .spotlight { opacity: 0.35; }
   .spotlight {
     pointer-events: none; position: absolute;
     background: radial-gradient(closest-side, rgb(26 38 255 / 0.55), rgb(0 7 205 / 0.18) 55%, transparent 100%);
