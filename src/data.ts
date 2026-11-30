@@ -93,17 +93,19 @@ export type Publication = {
   title: string
   authors: string
   venue: string
+  date: string
   year: number
   cited?: number
   note?: string
 }
 
-// Ordered by year, newest first. Authors and venues as listed on Google Scholar.
+// Newest first, by Google Scholar publication date. Authors and venues as listed on Google Scholar.
 export const publications: Publication[] = [
   {
     title: 'Markovian Transformers: Bridging Sequential Modeling and Attention Mechanisms',
     authors: 'VK Joshi, S Nirkhi, A Karande, M Motghare, K Singh, B Dey',
     venue: '3rd IEEE International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Applications (AIQSA-25), Nagpur',
+    date: 'Dec 2025',
     year: 2025,
     note: 'Presented',
   },
@@ -111,32 +113,37 @@ export const publications: Publication[] = [
     title: 'Enhancing Trust in VideoKYC: Deepfake Detection and Source Attribution',
     authors: 'S Mangrulkar, A Karande, A Zilpelwar, RS Iyengar',
     venue: '16th EAI International Conference on Digital Forensics & Cyber Crime, Miami, Florida',
+    date: 'Nov 2025',
     year: 2025,
     cited: 2,
     note: 'Presented',
   },
   {
-    title: 'Dynamic Character Replacement in Videos using Motion-Guided Diffusion Techniques',
-    authors: 'P Ghadekar, A Karande, B Chavhan, B Sadmake, N Mane, O Vyavhare, K Singh',
+    title: '“RAKSHAK” — A Voice Controlled Smart Safety Device',
+    authors: 'D Deshpande, C Rathadl, A Mali, S Jangral, A Karande, R Unde',
     venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    date: 'Jan 2025',
     year: 2025,
   },
   {
     title: 'Predictive Analysis of Autism Spectrum Disorder using Machine Learning',
     authors: 'B Chavan, A Karande, O Vyvhare, B Sadmake, N Mane, K Singh',
     venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    date: 'Jan 2025',
     year: 2025,
   },
   {
-    title: '“RAKSHAK” — A Voice Controlled Smart Safety Device',
-    authors: 'D Deshpande, C Rathadl, A Mali, S Jangral, A Karande, R Unde',
+    title: 'Dynamic Character Replacement in Videos using Motion-Guided Diffusion Techniques',
+    authors: 'P Ghadekar, A Karande, B Chavhan, B Sadmake, N Mane, O Vyavhare, K Singh',
     venue: 'Grenze International Journal of Engineering & Technology (GIJET) 11',
+    date: 'Jan 2025',
     year: 2025,
   },
   {
     title: 'Lunar Ejecta Pattern Detection and Analysis using Faster R-CNN and GAN Augmentation',
     authors: 'P Ghadekar, C Rathad, S Jangral, R Unde, A Mali, A Karande',
     venue: '14th International Conference on Cloud Computing, Data Science & Engineering (Confluence), IEEE, pp. 652–656',
+    date: 'Jan 2024',
     year: 2024,
     cited: 4,
   },
@@ -144,6 +151,7 @@ export const publications: Publication[] = [
     title: 'Mitigating Risks in Vehicle Fires: An Integrated Approach for Early Detection and Real-Time Alert System',
     authors: 'R Suryawanshi, H Bhagat, A Karande, P More, V More',
     venue: 'International Conference on Smart Systems: Innovations in Computing, Springer Nature Singapore, pp. 211–222',
+    date: 'Oct 2023',
     year: 2023,
     cited: 1,
   },

@@ -258,7 +258,7 @@ function Research() {
       <ol>
         {publications.map((p) => (
           <li key={p.title} className="grid gap-1 border-t border-hairline py-6 first:border-0 first:pt-0 sm:grid-cols-[80px_1fr] sm:gap-8">
-            <span className="tnum text-sm text-muted sm:pt-0.5">{p.year}</span>
+            <span className="tnum text-sm text-muted sm:pt-0.5">{p.date}</span>
             <div className="max-w-[820px]">
               <h3 className="text-lg font-medium leading-snug tracking-[-0.01em]">{p.title}</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-body">
